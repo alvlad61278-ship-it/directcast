@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.directcast.app"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.directcast.app"
